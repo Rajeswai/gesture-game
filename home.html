@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Home - Gesture Games{% endblock %}
+
+{% block content %}
+
+<!-- Banner Section -->
+<div class="banner">
+    <img src="https://img.freepik.com/premium-photo/virtual-archery-showdown_839035-277133.jpg?w=996" alt="Banner Image">
+    <div class="banner-text">🎯 Play Gesture Controlled Games!</div>
+    <a href="/game" class="start-btn">Start Game</a>
+</div>
+
+<!-- About Us Section -->
+<div class="section about">
+    <img src="https://i.ytimg.com/vi/ohdETMUU35g/maxresdefault.jpg" alt="Logo">
+    <div class="about-text">
+        <h2>About Gesture Games</h2>
+        <p>
+            Gesture Games lets you play fun interactive games using just your hand movements. 
+            Experience virtual reality without controllers! Our games are designed for all ages, 
+            fun, interactive, and easy to play.
+        </p>
+    </div>
+</div>
+
+<!-- Gallery Section (6 Separate Cards) -->
+<!-- Gallery Section (6 Separate Cards, 3 per row) -->
+<div class="section">
+    <h2 style="text-align:center; margin-bottom:40px;">Our Games</h2>
+    <div class="cards" style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px;">
+        <div class="card" style="width:300px;">
+            <img src="https://simple.game/assets/thumbs/u23403u2r2/archery-king.jpeg" alt="Game 1" style="height:200px; object-fit:cover;">
+            <p>Virtual Archery</p>
+        </div>
+        <div class="card" style="width:300px;">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/2275880/ss_39260f8a4a414307997e9ebc966765e84669bf73.1920x1080.jpg?t=1681244019" alt="Game 2" style="height:200px; object-fit:cover;">
+            <p>Gesture Runner</p>
+        </div>
+        <div class="card" style="width:300px;">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.TeUqtEh3nX1x_MB6btoFBwHaHa?pid=Api&P=0&h=180" alt="Game 3" style="height:200px; object-fit:cover;">
+            <p>Hand Soccer</p>
+        </div>
+        <div class="card" style="width:300px;">
+            <img src="http://cdn6.5bob.net/icon/c8/d3/c8d3fdd018d1d738395ea664129128bae24cb331.jpg" alt="Game 4" style="height:200px; object-fit:cover;">
+            <p>Fruit Slicer</p>
+        </div>
+        <div class="card" style="width:300px;">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.eDcdZck-sx-ekE3BMKHriQHaE8?pid=Api&P=0&h=180" alt="Game 5" style="height:200px; object-fit:cover;">
+            <p>Gesture Jump</p>
+        </div>
+        <div class="card" style="width:300px;">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.H2W16X63TdKBKFPnzdbOTAHaHa?pid=Api&P=0&h=180" alt="Game 6" style="height:200px; object-fit:cover;">
+            <p>Slide Puzzle</p>
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}About - Gesture Games{% endblock %}
+
+{% block content %}
+
+<!-- Banner Section -->
+<div class="banner">
+    <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000074087/d1841b9229da6944ce46cd93e719a58bb85242dc0accf9e1a2f1456cad07814a" alt="About Banner">
+    <div class="banner-text">🎯 About Gesture Games</div>
+</div>
+
+<!-- About Us Section -->
+<div class="section about" style="margin-bottom:60px;">
+    <img src="https://i.ytimg.com/vi/ohdETMUU35g/maxresdefault.jpg" alt="Logo" style="width:30%; border-radius:15px;">
+    <div class="about-text" style="width:65%;">
+        <h2 style="font-size:2rem;">About the Project</h2>
+        <p style="font-size:1.4rem; line-height:1.8;">
+            This project uses Flask, OpenCV, and MediaPipe to control games using hand gestures.
+            It enables users to interact with games without controllers, providing a fun and
+            immersive experience. Our aim is to combine AI technology with interactive gameplay
+            for all ages.
+        </p>
+    </div>
+</div>
+
+<!-- Mission & Vision Section -->
+<div class="section" style="display:flex; flex-direction:column; gap:50px;">
+
+    <!-- 1st Row: Image Left, Text Right -->
+    <div style="display:flex; align-items:center; gap:30px; flex-wrap:wrap;">
+        <img src="https://img.freepik.com/free-vector/mission-concept-illustration_114360-1413.jpg" alt="Mission" style="width:35%; border-radius:15px;">
+        <div style="width:60%;">
+            <h3 style="font-size:1.8rem;">Our Mission</h3>
+            <p style="font-size:1.3rem; line-height:1.6;">
+                To create immersive gesture-controlled games that are fun, interactive,
+                and accessible for players of all ages.
+            </p>
+        </div>
+    </div>
+
+    <!-- 2nd Row: Text Left, Image Right -->
+    <div style="display:flex; align-items:center; gap:30px; flex-wrap:wrap; flex-direction:row-reverse;">
+        <img src="https://img.freepik.com/free-vector/vision-concept-illustration_114360-1073.jpg" alt="Vision" style="width:35%; border-radius:15px;">
+        <div style="width:60%;">
+            <h3 style="font-size:1.8rem;">Our Vision</h3>
+            <p style="font-size:1.3rem; line-height:1.6;">
+                To integrate AI and gesture-based interaction into everyday gaming,
+                making virtual experiences more natural and engaging.
+            </p>
+        </div>
+    </div>
+
+    <!-- 3rd Row: Image Left, Text Right (reversed) -->
+    <div style="display:flex; align-items:center; gap:30px; flex-wrap:wrap;">
+        <img src="https://img.freepik.com/free-vector/future-technology-concept-illustration_114360-1183.jpg" alt="Future" style="width:35%; border-radius:15px;">
+        <div style="width:60%;">
+            <h3 style="font-size:1.8rem;">Future Goals</h3>
+            <p style="font-size:1.3rem; line-height:1.6;">
+                To expand our gesture-controlled game library and refine hand gesture
+                recognition for smoother, more intuitive gameplay experiences.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

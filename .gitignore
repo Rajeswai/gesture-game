@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.mp4
+*.avi
+*.zip
+*.h5
+*.tflite
+*.png
+*.jpg
+*.jpeg
+*.DS_Store
